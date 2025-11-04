@@ -1,8 +1,7 @@
 import React from 'react';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
-import { EditScreenInfo } from './EditScreenInfo';
-import { BottomTabs } from "./BottomTabs";
+import { MainScreen } from './MainScreen';
 
 type ScreenContentProps = {
   title: string;
@@ -13,13 +12,14 @@ type ScreenContentProps = {
 export const ScreenContent = ({ title, path, children }: ScreenContentProps) => {
   return (
     <View className={styles.container}>
-      <Text className={styles.title}>{title}</Text>
+      <MainScreen />
+      {/* <Text className={styles.title}>{title}</Text>
       <View className={styles.separator} />
-      <EditScreenInfo path={path} />
-      {children}
-      <View className="absolute bottom-0 left-0 right-0">
+      <EditScreenInfo path={path} /> */}
+      {/* {children} */}
+      {/* <View className="absolute bottom-0 left-0 right-0">
         <BottomTabs />
-      </View>
+      </View> */}
     </View>
   );
 };

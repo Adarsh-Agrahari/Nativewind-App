@@ -1,10 +1,13 @@
 import { View, Pressable, Animated } from 'react-native';
-import { useState, useRef } from 'react';
-import { Ionicons } from '@expo/vector-icons'; 
+import { useRef } from 'react';
+import { Ionicons } from '@expo/vector-icons';
 
-export const BottomTabs = () => {
-  const [activeTab, setActiveTab] = useState('Chats');
+type BottomTabsProps = {
+  activeTab: string;
+  onTabChange: (tabName: string) => void;
+};
 
+export const BottomTabs = ({ activeTab, onTabChange }: BottomTabsProps) => {
   const tabs = [
     { name: 'Chats', icon: 'chatbubbles-outline', activeIcon: 'chatbubbles' },
     { name: 'Updates', icon: 'notifications-outline', activeIcon: 'notifications' },
@@ -12,13 +15,13 @@ export const BottomTabs = () => {
     { name: 'Calls', icon: 'call-outline', activeIcon: 'call' },
   ];
 
-  // Animation values for fade and scale
+  // animation setup
   const animations = useRef(
     tabs.reduce(
       (acc, tab) => {
         acc[tab.name] = {
           scale: new Animated.Value(tab.name === activeTab ? 1.1 : 1),
-          opacity: new Animated.Value(1),
+          opacity: new Animated.Value(tab.name === activeTab ? 1 : 0.5),
         };
         return acc;
       },
@@ -27,19 +30,19 @@ export const BottomTabs = () => {
   ).current;
 
   const handlePress = (tabName: string) => {
-    setActiveTab(tabName);
+    onTabChange(tabName);
 
     tabs.forEach((tab) => {
       const isActive = tab.name === tabName;
       Animated.parallel([
         Animated.spring(animations[tab.name].scale, {
           toValue: isActive ? 1.1 : 1,
+          friction: 4,
           useNativeDriver: true,
-          friction: 2,
         }),
         Animated.timing(animations[tab.name].opacity, {
           toValue: isActive ? 1 : 0.5,
-          duration: 100,
+          duration: 200,
           useNativeDriver: true,
         }),
       ]).start();
@@ -50,12 +53,11 @@ export const BottomTabs = () => {
     <View className="flex-row items-center justify-around border-t border-gray-300 bg-white py-2 dark:border-gray-700 dark:bg-gray-900">
       {tabs.map((tab) => {
         const isActive = activeTab === tab.name;
-
         return (
           <Pressable
             key={tab.name}
             onPress={() => handlePress(tab.name)}
-            className="min-h-16 items-center justify-center px-10">
+            className="min-h-16 items-center justify-center px-8">
             <Animated.View
               style={{
                 transform: [{ scale: animations[tab.name].scale }],
