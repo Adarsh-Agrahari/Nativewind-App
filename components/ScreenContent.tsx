@@ -24,7 +24,7 @@ export const ScreenContent = ({ title, path, children }: ScreenContentProps) => 
   );
 };
 const styles = {
-  container: `items-center flex-1 justify-center bg-blue-200 border-2 border-pink-500`,
+  container: `items-center flex-1 justify-center bg-blue-200`,
   separator: `h-2 rounded-lg my-7 w-4/5 bg-pink-700`,
   title: `text-3xl font-bold text-red-500`,
 };
