@@ -1,0 +1,142 @@
+[
+  {
+    "id": "1",
+    "name": "Adarsh Agrahari",
+    "time": "10 minutes ago",
+    "avatar": "https://randomuser.me/api/portraits/men/1.jpg",
+    "status": "Just finished setting up my React Native app 🚀"
+  },
+  {
+    "id": "2",
+    "name": "Priya Sharma",
+    "time": "1 hour ago",
+    "avatar": "https://randomuser.me/api/portraits/women/22.jpg",
+    "status": "Exploring new UI concepts in Figma 💡"
+  },
+  {
+    "id": "3",
+    "name": "John Doe",
+    "time": "Yesterday, 6:20 PM",
+    "avatar": "https://randomuser.me/api/portraits/men/33.jpg",
+    "status": "Weekend coding marathon 🧠🔥"
+  },
+  {
+    "id": "4",
+    "name": "Tech Team",
+    "time": "Yesterday, 3:10 PM",
+    "avatar": "https://randomuser.me/api/portraits/men/44.jpg",
+    "status": "New update deployed to production ✅"
+  },
+  {
+    "id": "5",
+    "name": "Aditi Verma",
+    "time": "2 hours ago",
+    "avatar": "https://randomuser.me/api/portraits/women/45.jpg",
+    "status": "Sketching out a new app layout 🖋️📱"
+  },
+  {
+    "id": "6",
+    "name": "Rahul Singh",
+    "time": "3 hours ago",
+    "avatar": "https://randomuser.me/api/portraits/men/6.jpg",
+    "status": "Debugging some tricky backend logic 🐛"
+  },
+  {
+    "id": "7",
+    "name": "Sophia Lee",
+    "time": "5 hours ago",
+    "avatar": "https://randomuser.me/api/portraits/women/30.jpg",
+    "status": "Coffee + Code = Productivity ☕💻"
+  },
+  {
+    "id": "8",
+    "name": "Michael Brown",
+    "time": "Today, 9:00 AM",
+    "avatar": "https://randomuser.me/api/portraits/men/41.jpg",
+    "status": "Integrating Firebase Auth today 🔐"
+  },
+  {
+    "id": "9",
+    "name": "Neha Patel",
+    "time": "Today, 8:15 AM",
+    "avatar": "https://randomuser.me/api/portraits/women/28.jpg",
+    "status": "Working on some cool animations with Reanimated 🎨"
+  },
+  {
+    "id": "10",
+    "name": "Carlos Martinez",
+    "time": "Yesterday, 10:30 PM",
+    "avatar": "https://randomuser.me/api/portraits/men/19.jpg",
+    "status": "Finished optimizing API responses ⚡"
+  },
+  {
+    "id": "11",
+    "name": "Emily Johnson",
+    "time": "Yesterday, 5:45 PM",
+    "avatar": "https://randomuser.me/api/portraits/women/50.jpg",
+    "status": "Designing new onboarding screens ✨"
+  },
+  {
+    "id": "12",
+    "name": "David Kim",
+    "time": "2 days ago",
+    "avatar": "https://randomuser.me/api/portraits/men/12.jpg",
+    "status": "Migrating the project to TypeScript 🔄"
+  },
+  {
+    "id": "13",
+    "name": "Ananya Gupta",
+    "time": "2 days ago",
+    "avatar": "https://randomuser.me/api/portraits/women/16.jpg",
+    "status": "Brainstorming for our next app feature 💭📲"
+  },
+  {
+    "id": "14",
+    "name": "Chris Evans",
+    "time": "3 days ago",
+    "avatar": "https://randomuser.me/api/portraits/men/24.jpg",
+    "status": "Finally squashed that persistent bug 🐞✅"
+  },
+  {
+    "id": "15",
+    "name": "Meera Nair",
+    "time": "3 days ago",
+    "avatar": "https://randomuser.me/api/portraits/women/35.jpg",
+    "status": "Testing dark mode on our new design 🌙"
+  },
+  {
+    "id": "16",
+    "name": "James Wilson",
+    "time": "4 days ago",
+    "avatar": "https://randomuser.me/api/portraits/men/53.jpg",
+    "status": "Deployed version 2.0 successfully 🎉"
+  },
+  {
+    "id": "17",
+    "name": "Riya Kapoor",
+    "time": "4 days ago",
+    "avatar": "https://randomuser.me/api/portraits/women/62.jpg",
+    "status": "Experimenting with Lottie animations 💫"
+  },
+  {
+    "id": "18",
+    "name": "Ethan Walker",
+    "time": "5 days ago",
+    "avatar": "https://randomuser.me/api/portraits/men/72.jpg",
+    "status": "Setting up continuous integration pipelines 🧩"
+  },
+  {
+    "id": "19",
+    "name": "Isabella Rossi",
+    "time": "5 days ago",
+    "avatar": "https://randomuser.me/api/portraits/women/75.jpg",
+    "status": "UI review meeting went great today 🙌"
+  },
+  {
+    "id": "20",
+    "name": "Dev Community",
+    "time": "1 week ago",
+    "avatar": "https://randomuser.me/api/portraits/men/90.jpg",
+    "status": "Reached 10K members — thank you everyone! 🎊"
+  }
+]

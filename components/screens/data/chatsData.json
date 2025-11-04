@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1",
+    "name": "Adarsh Agrahari",
+    "message": "Hey! How’s your project going?",
+    "time": "09:25 AM",
+    "avatar": "https://randomuser.me/api/portraits/men/1.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Priya Sharma",
+    "message": "Let’s catch up later!",
+    "time": "08:50 AM",
+    "avatar": "https://randomuser.me/api/portraits/women/22.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Tech Team",
+    "message": "Deployment done ✅",
+    "time": "Yesterday",
+    "avatar": "https://randomuser.me/api/portraits/men/33.jpg"
+  },
+  {
+    "id": "4",
+    "name": "John Doe",
+    "message": "Can you send the files?",
+    "time": "Yesterday",
+    "avatar": "https://randomuser.me/api/portraits/men/44.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Family Group",
+    "message": "Dinner plan at 8 🍽️",
+    "time": "Yesterday",
+    "avatar": "https://randomuser.me/api/portraits/women/55.jpg"
+  },
+  {
+    "id": "6",
+    "name": "React Devs",
+    "message": "Expo SDK 52 is out!",
+    "time": "2 days ago",
+    "avatar": "https://randomuser.me/api/portraits/men/66.jpg"
+  },
+  {
+    "id": "7",
+    "name": "Design Team",
+    "message": "New Figma file uploaded 🎨",
+    "time": "3 days ago",
+    "avatar": "https://randomuser.me/api/portraits/women/77.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Freelancer Hub",
+    "message": "Payment received 💰",
+    "time": "3 days ago",
+    "avatar": "https://randomuser.me/api/portraits/men/88.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Product Team",
+    "message": "New feature added! 🎉",
+    "time": "4 days ago",
+    "avatar": "https://randomuser.me/api/portraits/women/99.jpg"
+  },
+  {
+    "id": "10",
+    "name": "Work Team",
+    "message": "Meeting scheduled for tomorrow 📅",
+    "time": "4 days ago",
+    "avatar": "https://randomuser.me/api/portraits/men/10.jpg"
+  },
+  {
+    "id": "11",
+    "name": "Marketing Team",
+    "message": "New campaign launched! 🚀",
+    "time": "5 days ago",
+    "avatar": "https://randomuser.me/api/portraits/women/11.jpg"
+  },
+  {
+    "id": "12",
+    "name": "Sales Team",
+    "message": "New lead added! 🎉",
+    "time": "5 days ago",
+    "avatar": "https://randomuser.me/api/portraits/men/12.jpg"
+  },
+  {
+    "id": "13",
+    "name": "Support Team",
+    "message": "Ticket resolved! 🎉",
+    "time": "5 days ago",
+    "avatar": "https://randomuser.me/api/portraits/women/13.jpg"
+  }
+]

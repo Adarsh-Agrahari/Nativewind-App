@@ -1,0 +1,142 @@
+[
+  {
+    "id": "1",
+    "name": "React Developers",
+    "description": "All about React, Expo & NativeWind.",
+    "members": "1.2K members",
+    "avatar": "https://img.icons8.com/color/96/react-native.png"
+  },
+  {
+    "id": "2",
+    "name": "Design Enthusiasts",
+    "description": "Share creative UI & UX ideas.",
+    "members": "842 members",
+    "avatar": "https://img.icons8.com/color/96/figma--v1.png"
+  },
+  {
+    "id": "3",
+    "name": "Startup Founders",
+    "description": "Network and build your next idea.",
+    "members": "3.4K members",
+    "avatar": "https://img.icons8.com/color/96/blockchain-technology.png"
+  },
+  {
+    "id": "4",
+    "name": "AI Innovators",
+    "description": "Discuss LLMs, ML models, and the future of AI.",
+    "members": "2.5K members",
+    "avatar": "https://img.icons8.com/color/96/artificial-intelligence.png"
+  },
+  {
+    "id": "5",
+    "name": "Web Wizards",
+    "description": "Frontend, backend, and everything web.",
+    "members": "1.8K members",
+    "avatar": "https://img.icons8.com/color/96/source-code.png"
+  },
+  {
+    "id": "6",
+    "name": "Mobile App Creators",
+    "description": "Discuss iOS, Android, and cross-platform tools.",
+    "members": "1.1K members",
+    "avatar": "https://img.icons8.com/color/96/smartphone-tablet.png"
+  },
+  {
+    "id": "7",
+    "name": "Product Managers",
+    "description": "Talk strategy, roadmaps, and user experience.",
+    "members": "973 members",
+    "avatar": "https://img.icons8.com/color/96/product.png"
+  },
+  {
+    "id": "8",
+    "name": "Game Developers",
+    "description": "Unreal, Unity, Godot, and more game engines.",
+    "members": "2.1K members",
+    "avatar": "https://img.icons8.com/color/96/controller.png"
+  },
+  {
+    "id": "9",
+    "name": "Blockchain Builders",
+    "description": "Learn about Web3, NFTs, and smart contracts.",
+    "members": "1.9K members",
+    "avatar": "https://img.icons8.com/color/96/blockchain-technology.png"
+  },
+  {
+    "id": "10",
+    "name": "Indie Hackers",
+    "description": "Bootstrapping, side projects, and solopreneurship.",
+    "members": "3.8K members",
+    "avatar": "https://img.icons8.com/color/96/idea.png"
+  },
+  {
+    "id": "11",
+    "name": "Data Scientists",
+    "description": "Discuss data visualization, Python, and statistics.",
+    "members": "2.3K members",
+    "avatar": "https://img.icons8.com/color/96/combo-chart--v1.png"
+  },
+  {
+    "id": "12",
+    "name": "Cloud Architects",
+    "description": "Explore AWS, Azure, and cloud infrastructure.",
+    "members": "1.5K members",
+    "avatar": "https://img.icons8.com/color/96/virtual-reality.png"
+  },
+  {
+    "id": "13",
+    "name": "Cybersecurity Experts",
+    "description": "Security, encryption, and digital privacy.",
+    "members": "1.6K members",
+    "avatar": "https://img.icons8.com/color/96/security-checked--v1.png"
+  },
+  {
+    "id": "14",
+    "name": "Open Source Hub",
+    "description": "Collaborate on FOSS projects and tools.",
+    "members": "2.2K members",
+    "avatar": "https://img.icons8.com/color/96/github--v1.png"
+  },
+  {
+    "id": "15",
+    "name": "Tech Writers",
+    "description": "Improve documentation and content writing skills.",
+    "members": "721 members",
+    "avatar": "https://img.icons8.com/color/96/technical-support.png"
+  },
+  {
+    "id": "16",
+    "name": "AR & VR Creators",
+    "description": "Build immersive virtual and augmented experiences.",
+    "members": "1.4K members",
+    "avatar": "https://img.icons8.com/color/96/virtual-reality.png"
+  },
+  {
+    "id": "17",
+    "name": "Digital Nomads",
+    "description": "Remote work, travel hacks, and global lifestyles.",
+    "members": "4.2K members",
+    "avatar": "https://img.icons8.com/color/96/globe--v1.png"
+  },
+  {
+    "id": "18",
+    "name": "UI Motion Designers",
+    "description": "Learn about animations and microinteractions.",
+    "members": "894 members",
+    "avatar": "https://img.icons8.com/color/96/animation.png"
+  },
+  {
+    "id": "19",
+    "name": "Entrepreneur Lounge",
+    "description": "Discuss funding, growth, and startup strategy.",
+    "members": "2.9K members",
+    "avatar": "https://img.icons8.com/color/96/business.png"
+  },
+  {
+    "id": "20",
+    "name": "Tech Career Hub",
+    "description": "Find jobs, share resumes, and grow your career.",
+    "members": "3.1K members",
+    "avatar": "https://img.icons8.com/color/96/briefcase.png"
+  }
+]
