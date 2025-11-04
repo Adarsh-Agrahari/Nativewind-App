@@ -11,6 +11,7 @@ export const EditScreenInfo = ({ path }: { path: string }) => {
         <Text className={styles.getStartedText}>{title}</Text>
         <View className={styles.codeHighlightContainer + styles.homeScreenFilename}>
           <Text>{path}</Text>
+          <Text className="text-xl font-bold text-purple-500">Welcome to Nativewind!</Text>
         </View>
         <Text className={styles.getStartedText}>{description}</Text>
       </View>
@@ -20,7 +21,7 @@ export const EditScreenInfo = ({ path }: { path: string }) => {
 
 const styles = {
   codeHighlightContainer: `rounded-md px-1`,
-  getStartedContainer: `items-center mx-12`,
+  getStartedContainer: `items-center mx-12 bg-blue800 rounded-lg p-8`,
   getStartedText: `text-lg leading-6 text-center`,
   helpContainer: `items-center mx-5 mt-4`,
   helpLink: `py-4`,
